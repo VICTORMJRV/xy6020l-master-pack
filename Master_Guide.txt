@@ -1,0 +1,1 @@
+curl -L -o XY6020L_Master_Pack.txt "PASTE_YOUR_COPIED_LINK_HERE"
